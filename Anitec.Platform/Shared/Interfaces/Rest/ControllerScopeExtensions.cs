@@ -8,7 +8,7 @@ namespace Anitec.Platform.Shared.Interfaces.Rest;
 public static class ControllerScopeExtensions
 {
     /// <summary>
-    ///     The user that the authorization middleware stored for this request.
+    ///     The user that the authorization middleware stored in <c>HttpContext.Items["User"]</c> for this request.
     ///     Only call it from actions protected with the Authorize attribute.
     /// </summary>
     public static User CurrentUser(this ControllerBase controller) =>
