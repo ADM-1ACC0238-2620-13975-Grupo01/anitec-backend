@@ -44,6 +44,7 @@ public class AnimalsController(
     {
         var scope = await this.ScopeAsync(accessScopeService, cancellationToken);
         var result = await queryService.Handle(new GetAllAnimalsQuery(), cancellationToken);
+        // Apply ownership visibility before the optional archive filter to avoid exposing cross-tenant records.
         return Ok(result.Where(animal => scope.CanSeeAnimalId(animal.Id))
             .Where(animal => archived is not { } wanted || IsArchived(animal) == wanted)
             .Select(AnimalResourceFromEntityAssembler.ToResourceFromEntity));
