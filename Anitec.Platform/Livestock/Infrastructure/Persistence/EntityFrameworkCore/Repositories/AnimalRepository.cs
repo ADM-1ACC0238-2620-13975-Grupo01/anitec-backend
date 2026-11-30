@@ -5,6 +5,9 @@ using Anitec.Platform.Shared.Infrastructure.Persistence.EntityFrameworkCore.Repo
 
 namespace Anitec.Platform.Livestock.Infrastructure.Persistence.EntityFrameworkCore.Repositories;
 
+/// <summary>
+/// EF Core repository of animals; it only uses the CRUD operations inherited from BaseRepository.
+/// </summary>
 public class AnimalRepository(AppDbContext context) : BaseRepository<Animal>(context), IAnimalRepository
 {
 }

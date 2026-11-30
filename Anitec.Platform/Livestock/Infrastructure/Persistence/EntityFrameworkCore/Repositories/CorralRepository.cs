@@ -5,6 +5,9 @@ using Anitec.Platform.Shared.Infrastructure.Persistence.EntityFrameworkCore.Repo
 
 namespace Anitec.Platform.Livestock.Infrastructure.Persistence.EntityFrameworkCore.Repositories;
 
+/// <summary>
+/// EF Core repository of corrals; it only uses the CRUD operations inherited from BaseRepository.
+/// </summary>
 public class CorralRepository(AppDbContext context) : BaseRepository<Corral>(context), ICorralRepository
 {
 }
