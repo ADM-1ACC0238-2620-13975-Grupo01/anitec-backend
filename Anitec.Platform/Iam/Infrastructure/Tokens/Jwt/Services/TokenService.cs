@@ -11,10 +11,10 @@ namespace Anitec.Platform.Iam.Infrastructure.Tokens.Jwt.Services;
 
 /**
  * <summary>
- *     The token service
+ *     Issues seven-day HMAC-signed JWTs containing the user id, username, and role claims required by authorization.
  * </summary>
  * <remarks>
- *     This class is used to generate and validate tokens
+ *     Validation uses zero clock skew so an expired token cannot extend the authenticated session.
  * </remarks>
  */
 public class TokenService(IOptions<TokenSettings> tokenSettings) : ITokenService
