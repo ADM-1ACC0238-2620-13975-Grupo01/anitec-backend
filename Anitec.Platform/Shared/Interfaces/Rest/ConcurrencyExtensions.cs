@@ -28,6 +28,7 @@ public static class ConcurrencyExtensions
         var header = controller.Request.Headers.IfMatch;
         if (header.Count == 0) return null;
 
+        // Normalize weak, quoted, and comma-separated entity tags before comparing the numeric version.
         var current = currentVersion.ToString();
         var matches = header
             .SelectMany(value => (value ?? string.Empty).Split(','))
