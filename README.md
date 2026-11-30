@@ -2,7 +2,7 @@
 
 Backend ASP.NET Core para AniTec.
 
-<!-- Documentation maintenance marker: pass 20. -->
+<!-- Documentation review: backend overview; pass 20. -->
 
 ## Tecnologias
 
