@@ -21,6 +21,10 @@ using Swashbuckle.AspNetCore.Annotations;
 
 namespace Anitec.Platform.Analytics.Interfaces.Rest;
 
+/// <summary>
+/// Aggregates dashboard projections from bounded-context query services without persisting derived metrics.
+/// Every projection is constrained to the authenticated rancher or veterinarian before totals are calculated.
+/// </summary>
 [Authorize("Rancher", "Veterinarian")]
 [ApiController]
 [Route("api/v1/analytics")]
