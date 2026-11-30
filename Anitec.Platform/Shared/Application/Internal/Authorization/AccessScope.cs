@@ -55,7 +55,7 @@ public sealed class AccessScope(
             ? veterinarianId == UserId && (ownerId is null || CanSeeRancher(ownerId))
             : ownerId == UserId;
 
-    /// <summary>A device is visible when it hangs from a visible herd or animal.</summary>
+    /// <summary>A device is visible when either its herd or its individual animal belongs to the resolved scope.</summary>
     public bool CanSeeDevice(Device device) =>
         device.HerdId is { } herdId && herdIds.Contains(herdId)
         || device.AnimalId is { } animalId && animalIds.Contains(animalId);
