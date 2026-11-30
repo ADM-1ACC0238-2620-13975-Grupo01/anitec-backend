@@ -8,5 +8,8 @@ namespace Anitec.Platform.Iam.Infrastructure.Tokens.Jwt.Configuration;
  */
 public class TokenSettings
 {
+    /// <summary>
+    ///     Key used to sign and validate the JWT tokens. It is read from the "TokenSettings" section.
+    /// </summary>
     public required string Secret { get; set; }
 }
