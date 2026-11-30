@@ -1,6 +1,6 @@
 # Learning Center Platform — REST API Technical Stories
 
-<!-- Documentation review: REST technical stories; pass 4. -->
+<!-- Documentation review: REST technical stories; pass 5. -->
 
 ## Overview
 
