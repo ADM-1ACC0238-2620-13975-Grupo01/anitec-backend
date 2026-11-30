@@ -1,8 +1,9 @@
 namespace Anitec.Platform.Iam.Infrastructure.Pipeline.Middleware.Attributes;
 
 /**
- * This attribute is used to decorate controllers and actions that do not require authorization.
- * It skips authorization if the action is decorated with [AllowAnonymous] attribute.
+ * This attribute is used to decorate actions that do not require authorization.
+ * It can only be applied to methods; RequestAuthorizationMiddleware skips the token check
+ * for any action decorated with it.
  */
 [AttributeUsage(AttributeTargets.Method)]
 public class AllowAnonymousAttribute : Attribute

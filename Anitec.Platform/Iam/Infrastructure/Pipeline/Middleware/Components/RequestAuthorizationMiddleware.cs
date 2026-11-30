@@ -105,6 +105,7 @@ public class RequestAuthorizationMiddleware(RequestDelegate next)
         await next(context);
     }
 
+    /// <summary>Ends the request with a 401 status and a JSON problem body.</summary>
     private static async Task WriteUnauthorizedAsync(HttpContext context)
     {
         context.Response.StatusCode = StatusCodes.Status401Unauthorized;
