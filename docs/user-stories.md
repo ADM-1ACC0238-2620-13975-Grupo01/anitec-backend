@@ -175,3 +175,5 @@ Acceptance criteria:
 
 ---
 
+
+<!-- Revision de contenido: user-stories; ronda 1. -->
