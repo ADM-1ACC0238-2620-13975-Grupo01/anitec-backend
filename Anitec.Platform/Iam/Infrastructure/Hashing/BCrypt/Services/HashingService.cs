@@ -5,7 +5,7 @@ namespace Anitec.Platform.Iam.Infrastructure.Hashing.BCrypt.Services;
 
 /**
  * <summary>
- *     This class is responsible for hashing and validating passwords.
+ *     Password adapter backed by BCrypt; each hash contains its own salt and work-factor metadata.
  * </summary>
  */
 public class HashingService : IHashingService
