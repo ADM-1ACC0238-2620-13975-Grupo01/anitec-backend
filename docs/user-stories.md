@@ -1,5 +1,7 @@
 # Learning Center Platform — REST API Technical Stories
 
+<!-- Documentation review: REST technical stories; pass 1. -->
+
 ## Overview
 
 This document contains API-focused technical stories intended for frontend or mobile developers integrating with the Learning Center Platform REST API (ASP.NET Core). 
