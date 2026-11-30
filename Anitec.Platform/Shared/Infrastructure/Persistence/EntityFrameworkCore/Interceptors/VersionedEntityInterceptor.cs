@@ -6,7 +6,8 @@ namespace Anitec.Platform.Shared.Infrastructure.Persistence.EntityFrameworkCore.
 
 /// <summary>
 ///     Raises <see cref="IVersionedEntity.Version" /> by one every time a record is modified, so that each
-///     saved change produces a new version. New records keep the initial version.
+///     saved change produces a new version. New records keep the initial version, and EF compares the original
+///     value during the update to provide optimistic-concurrency protection.
 /// </summary>
 public sealed class VersionedEntityInterceptor : SaveChangesInterceptor
 {
