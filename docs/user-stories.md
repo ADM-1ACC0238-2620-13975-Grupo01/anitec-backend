@@ -176,4 +176,4 @@ Acceptance criteria:
 ---
 
 
-<!-- Revision de contenido: user-stories; ronda 3. -->
+<!-- Revision de contenido: user-stories; ronda 4. -->
