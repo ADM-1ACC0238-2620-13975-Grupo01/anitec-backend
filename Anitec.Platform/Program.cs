@@ -90,6 +90,7 @@ using Microsoft.Extensions.Localization;
 using Microsoft.OpenApi;
 using ProblemDetailsFactory = Anitec.Platform.Shared.Interfaces.Rest.ProblemDetails.ProblemDetailsFactory;
 
+// Create the persistent upload path before controllers accept animal images.
 Directory.CreateDirectory(Path.Combine(Directory.GetCurrentDirectory(), "wwwroot", "uploads", "animals"));
 
 var builder = WebApplication.CreateBuilder(args);
