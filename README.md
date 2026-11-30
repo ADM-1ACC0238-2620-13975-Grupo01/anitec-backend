@@ -175,3 +175,5 @@ El proyecto `Anitec.Platform.Tests` (xUnit) contiene tres tipos de pruebas. No n
 ```powershell
 dotnet test
 ```
+
+<!-- Revision de contenido: README; ronda 1. -->
