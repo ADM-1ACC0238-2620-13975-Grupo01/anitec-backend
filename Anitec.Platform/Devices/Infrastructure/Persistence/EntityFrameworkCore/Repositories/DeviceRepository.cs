@@ -5,6 +5,9 @@ using Anitec.Platform.Shared.Infrastructure.Persistence.EntityFrameworkCore.Repo
 
 namespace Anitec.Platform.Devices.Infrastructure.Persistence.EntityFrameworkCore.Repositories;
 
+/// <summary>
+/// EF Core repository of IoT devices; it only uses the CRUD operations inherited from BaseRepository.
+/// </summary>
 public class DeviceRepository(AppDbContext context) : BaseRepository<Device>(context), IDeviceRepository
 {
 }
