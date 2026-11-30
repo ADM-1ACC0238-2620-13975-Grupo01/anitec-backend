@@ -62,6 +62,7 @@ public class IdempotencyMiddleware(RequestDelegate next)
         }
 
         var cancellationToken = context.RequestAborted;
+        // Bind the key to method, path, and body so reusing it for a different command is rejected.
         var hash = await HashRequestAsync(context.Request, cancellationToken);
 
         var existing = await repository.FindAsync(user.Id, key, cancellationToken);
