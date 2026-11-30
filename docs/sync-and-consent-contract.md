@@ -1,6 +1,6 @@
 # Contrato de sincronización y consentimiento veterinario
 
-<!-- Documentation review: sync and consent contract; pass 4. -->
+<!-- Documentation review: sync and consent contract; pass 5. -->
 
 Resumen para quien consume la API desde Android o Flutter (Sprint 3: US-020 a US-022, TS-007, US-032).
 Los detalles de cada endpoint están en Swagger.
