@@ -56,4 +56,4 @@ Para editar o borrar sin pisar cambios ajenos, el cliente envía `If-Match: "<ve
 - Sin `If-Match` el comportamiento es el anterior (gana el último en escribir). `*` acepta cualquier versión.
 - Si dos cambios compiten en el mismo instante, el perdedor recibe `409` y no se pierde nada.
 
-<!-- Revision de contenido: sync-and-consent-contract; ronda 3. -->
+<!-- Revision de contenido: sync-and-consent-contract; ronda 4. -->
