@@ -6,7 +6,7 @@ using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Localization;
 
-// For OperationCanceledException
+// Central boundary for translating uncaught infrastructure failures into localized Problem Details responses.
 
 namespace Anitec.Platform.Shared.Infrastructure.Pipeline.Middleware.Components;
 
