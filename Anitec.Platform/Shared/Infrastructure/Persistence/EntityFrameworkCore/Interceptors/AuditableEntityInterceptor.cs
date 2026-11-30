@@ -43,6 +43,7 @@ public sealed class AuditableEntityInterceptor : SaveChangesInterceptor
     {
         if (context is null) return;
 
+        // Use one instant per SaveChanges call so every entity in the unit of work shares a consistent timestamp.
         var now = DateTimeOffset.UtcNow;
 
         foreach (var entry in context.ChangeTracker.Entries<IAuditableEntity>())
