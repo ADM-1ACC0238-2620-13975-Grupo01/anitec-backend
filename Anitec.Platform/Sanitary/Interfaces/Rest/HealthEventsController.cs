@@ -33,6 +33,7 @@ public class HealthEventsController(
     {
         var scope = await this.ScopeAsync(accessScopeService, cancellationToken);
         var result = await queryService.Handle(new GetAllHealthEventsQuery(), cancellationToken);
+        // The query service spans the domain; the REST boundary restricts results to the caller's animal scope.
         return Ok(result.Where(healthEvent => scope.CanSeeAnimalId(healthEvent.AnimalId))
             .Select(HealthEventResourceFromEntityAssembler.ToResourceFromEntity));
     }
