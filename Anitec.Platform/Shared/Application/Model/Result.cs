@@ -1,4 +1,4 @@
-// Added for Enum
+// Application services return explicit success/failure values instead of leaking domain exceptions to controllers.
 
 namespace Anitec.Platform.Shared.Application.Model;
 
@@ -8,7 +8,7 @@ namespace Anitec.Platform.Shared.Application.Model;
 /// <typeparam name="T">The type of the result value.</typeparam>
 public class Result<T>
 {
-    // Modified constructor to include message and Enum? error
+    // A failed result carries no value; a successful result carries neither message nor error code.
     protected Result(bool isSuccess, T? value, string message, Enum? error)
     {
         IsSuccess = isSuccess;
@@ -19,9 +19,9 @@ public class Result<T>
 
     public bool IsSuccess { get; }
     public bool IsFailure => !IsSuccess;
-    public T? Value { get; } // Made nullable for failure cases
-    public string Message { get; } // New property
-    public Enum? Error { get; } // Changed type to Enum?
+    public T? Value { get; } // Nullable because failure results intentionally have no payload.
+    public string Message { get; } // Human-readable context supplied by the application service.
+    public Enum? Error { get; } // Bounded-context error code used for deterministic controller mapping.
 
     // Modified Success method to match new constructor
     public static Result<T> Success(T value)
